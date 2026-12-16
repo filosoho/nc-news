@@ -24,7 +24,7 @@
   },
   "homepage": "https://github.com/northcoders/be-nc-news#readme",
   "devDependencies": {
-    "jest": "^27.5.1",
+    "jest": "^30.5.2",
     "jest-extended": "^2.0.0",
     "jest-sorted": "^1.0.15",
     "pg-format": "^1.0.4",
@@ -41,5 +41,9 @@
     "setupFilesAfterEnv": [
       "jest-extended/all"
     ]
+  },
+  "overrides": {
+    "glob": "^14.0.9",
+    "minimatch": "^11.0.13"
   }
 }
