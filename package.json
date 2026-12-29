@@ -25,17 +25,17 @@
   "homepage": "https://github.com/northcoders/be-nc-news#readme",
   "devDependencies": {
     "jest": "^30.5.2",
-    "jest-extended": "^2.0.0",
+    "jest-extended": "^2.1.0",
     "jest-sorted": "^1.0.15",
     "pg-format": "^1.0.4",
-    "supertest": "^7.0.0"
+    "supertest": "^7.3.2"
   },
   "dependencies": {
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
     "express": "^4.19.2",
-    "husky": "^8.0.2",
-    "pg": "^8.7.3"
+    "husky": "^8.0.3",
+    "pg": "^8.23.1"
   },
   "jest": {
     "setupFilesAfterEnv": [
